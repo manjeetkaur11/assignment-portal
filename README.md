@@ -40,3 +40,9 @@ Use these accounts to test both role-based dashboards:
    ```bash
    git clone [https://github.com/manjeetkaur11/assignment-portal.git](https://github.com/manjeetkaur11/assignment-portal.git)
    cd assignment-portal
+
+2. Install dependencies and start the development server:
+   ```bash
+   npm install
+   npm run dev
+
